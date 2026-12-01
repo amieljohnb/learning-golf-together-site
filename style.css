@@ -16,9 +16,8 @@ main, header, footer { max-width: 680px; margin: 0 auto; padding: 0 20px; }
 
 header { padding-top: 32px; }
 header a.logo { display: inline-block; }
-/* The light lockup carries its own #E6E4E0 tile, a shade off the light page (#F2F0EC): round it so it reads as a
-   badge until the logo files settle (HANDOFF, Amiel's logo review). */
-header img { display: block; width: 260px; max-width: 100%; height: auto; border-radius: 14px; }
+/* Both lockups are transparent (2026-12-02 logo review), so they sit straight on the page. */
+header img { display: block; width: 260px; max-width: 100%; height: auto; }
 
 nav { margin: 20px 0 8px; display: flex; flex-wrap: wrap; gap: 8px 20px; }
 

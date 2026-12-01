@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 1000" preserveAspectRatio="xMidYMin meet">
-<!-- G2 daily ring: horizontal lockup, dark -->
-<rect id="bg" x="0" y="0" width="3000" height="1000" fill="#181818"/>
+<!-- G2 daily ring: horizontal lockup, dark, transparent -->
+<rect id="bg" x="0" y="0" width="3000" height="1000" fill="none"/>
 <g id="lm">
 <path d="M1020.97 494.87A294.12 294.12 0 0 1 746.01 793.5L746.01 734.52A235.3 235.3 0 0 0 962.15 495.89Z" fill="#3A3F4A"/>
 <path d="M707.77 793.5A294.12 294.12 0 1 1 988.34 365.28L935.46 391.08A235.3 235.3 0 1 0 707.77 734.52Z" fill="#2468E8"/>
