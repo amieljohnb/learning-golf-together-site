@@ -1,4 +1,4 @@
-/* Learning Golf Together web pages (privacy, support). Colours come from tokens.css, which tools/gen_theme.py
+/* Learning Golf Together web pages (home, support, privacy, delete account). Colours come from tokens.css, which tools/gen_theme.py
    generates from brand/tokens.json. No web fonts, cookies, scripts or analytics: these pages make no requests
    beyond their own files. */
 *, *::before, *::after { box-sizing: border-box; }
@@ -48,3 +48,13 @@ a:focus-visible { outline: 3px solid var(--primary-text); outline-offset: 3px; b
 .card li::before { content: "✓"; position: absolute; left: 0; color: var(--success); font-weight: 700; }
 
 footer { padding-top: 24px; padding-bottom: 48px; margin-top: 40px; border-top: 1px solid var(--divider); color: var(--text-secondary); font-size: 0.95rem; }
+
+/* The placeholder home page: one calm screen, centred. */
+.home { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; }
+.home main { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding-top: 48px; padding-bottom: 32px; }
+.home .hero { display: block; width: min(440px, 100%); height: auto; }
+.home h1 { font-size: clamp(1.7rem, 6vw, 2.6rem); max-width: 18ch; margin: 40px 0 14px; text-wrap: balance; }
+.home .lede { max-width: 42ch; margin-bottom: 28px; text-wrap: balance; }
+.soon { background: var(--primary); color: var(--on-primary); font-weight: 700; border-radius: 16px; padding: 12px 22px; margin-bottom: 20px; }
+.home .muted { text-wrap: balance; }
+.home footer { width: 100%; text-align: center; margin-top: 0; }
